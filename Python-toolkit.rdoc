@@ -6,3 +6,6 @@ Welcome to the aprogrammer wiki!
 * split() - This method removes all the trailing and leading spaces of the input string and as well as for words of the string
 
  Eg: "   Sachin  is a  great player".split() -> ['Sachin','is','a','great','player']
+
+* Swapping two objects in pythonic way
+     a, b = b, a
