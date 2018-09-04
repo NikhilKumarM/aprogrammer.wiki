@@ -1,13 +1,13 @@
 Fundamental Data Structures in any programming language are:
 * Arrays
-* LinkedList
+* Linked List
 * Strings
-* Stacks
-* Queues
+* Stack
+* Queue
 * HashMap/ Dictionary
 * HashSet/ Set
 * Heaps/ Priority Queue
 * Trees
-1. Binary Search Tree
-2. Binary Tree  
+&nbsp &nbsp &nbsp &nbsp 1. Binary Search Tree
+&nbsp &nbsp &nbsp &nbsp 2. Binary Tree  
 * Graphs
